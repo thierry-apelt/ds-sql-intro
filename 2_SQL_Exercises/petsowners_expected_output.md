@@ -2,7 +2,7 @@
 
 *Note: This markdown files contains the questions as well as the expected outputs of the queries you need to run in order to answer them.*
 
-You are assisting a vet clinic in making sense of their data. Their data is in two tables. And they need you tu perform the following analytics:
+You are assisting a vet clinic in making sense of their data. Their data is in four tables: `pets` and `owners`, plus `procedurehistory` and `proceduredetails` for the second part. They need you to perform the following analytics:
 
 1. How many pets, how many owners? Hint: [COUNT()](https://www.postgresql.org/docs/8.2/functions-aggregate.html)
 
@@ -40,7 +40,7 @@ Expected output:
 Expected output: 
 ![expected output owner of more pets](../assets/1.6_owner_more_pets.png)
 
-7. Do the owners that have more than one pet have the same kind of pet. [ARRAY_AGG](https://www.postgresqltutorial.com/postgresql-aggregate-functions/postgresql-array_agg/)
+7. Do the owners that have more than one pet have the same kind of pet? [ARRAY_AGG](https://www.postgresqltutorial.com/postgresql-aggregate-functions/postgresql-array_agg/)
    
 Expected output (one possible approach): 
 ![expected output](../assets/1.7_different_kinds_per_owner.png)
