@@ -201,7 +201,7 @@ Returns rows that have a **match** in **both** tables. Rows with no match are ex
 
 ```sql
 -- t1 and t2 are aliases for table_name_1 and table_name_2
-SELECT t1.column_name, t2.column_name, 
+SELECT t1.column_name, t2.column_name
 FROM table_name_1 AS t1
 INNER JOIN table_name_2 AS t2 ON t1.key = t2.key;
 ```
@@ -597,7 +597,6 @@ Let us now get some more information by joining tables together. Use SQL to:
 - [**Database**](https://en.wikipedia.org/wiki/Database)
 - [**Types of Database Management Systems**](https://www.c-sharpcorner.com/UploadFile/65fc13/types-of-database-management-systems/)
 - [**PostgreSQL Create Table**](https://www.postgresqltutorial.com/postgresql-create-table/)
-- [**SQL Joins Explained Visually**](https://theartofpostgresql.com/blog/2019-09-sql-joins/)
 - [**SQL Joins Explained Visually**](https://theartofpostgresql.com/blog/2019-09-sql-joins/)
 - [**PostgreSQL Aggregate Functions**](https://www.postgresql.org/docs/current/functions-aggregate.html)
 - [**W3Schools SQL Reference**](https://www.w3schools.com/sql/)
