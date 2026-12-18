@@ -102,7 +102,3 @@ SELECT p.name AS pet_name, p.kind, o.name AS owner_name
 FROM pets AS p
 INNER JOIN owners AS o
     ON p.ownerid = o.ownerid;
-
-SELECT COUNT(*) FROM pets   WHERE name = 'Bruce';
-SELECT COUNT(*) FROM owners WHERE name = 'Bruce';
-
