@@ -78,12 +78,8 @@ ORDER BY pet_count DESC;
 SELECT AVG(age) AS average_age
 FROM pets;
 
-SELECT PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY cnt) AS median_count
-FROM (
-    SELECT COUNT(*) AS cnt
-    FROM pets
-    GROUP BY age
-) AS counts;
+SELECT PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY age) AS median_age
+FROM pets;
 
 SELECT kind, ROUND(AVG(age), 2) AS average_age
 FROM pets
