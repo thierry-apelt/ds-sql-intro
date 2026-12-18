@@ -19,12 +19,12 @@ SELECT
 SELECT name, COUNT(*) AS name_count
 FROM pets
 GROUP BY "name" 
-ORDER BY name_count desc
+ORDER BY name_count desc;
 
 SELECT name, COUNT(*) AS name_count
 FROM pets
 GROUP BY "name" 
-ORDER BY name_count asc
+ORDER BY name_count asc;
 
 SELECT name, COUNT(*) AS name_count
 FROM pets
@@ -76,7 +76,7 @@ GROUP BY gender, kind
 ORDER BY pet_count DESC;
 
 SELECT AVG(age) AS average_age
-FROM pets
+FROM pets;
 
 SELECT PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY cnt) AS median_count
 FROM (
